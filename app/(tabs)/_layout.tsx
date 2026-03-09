@@ -1,28 +1,33 @@
-import { Ionicons, MaterialIcons } from "@expo/vector-icons"
-import { Tabs } from "expo-router"
+import { Tabs } from "expo-router";
+import { Ionicons, Feather } from "@expo/vector-icons";
 
-export default function TabLayout(){
+
+export default function TabsLayout() {
   return (
     <Tabs
       screenOptions={{
         headerShown: false,
-        tabBarActiveTintColor: "blue"
+        tabBarActiveTintColor: "purple",
       }}
+
     >
-      <Tabs.Screen 
-        name="(inicio)" 
+      <Tabs.Screen
+        name="(inicio)"
         options={{
           title: "Inicio",
           tabBarIcon: ({ color }) => <Ionicons name="home" size={24} color={color} />
         }}
       />
-      <Tabs.Screen 
-        name="SegundoTabComponent" 
+
+      <Tabs.Screen
+        name="(searchHero)"
         options={{
-          title: "Apple",
-          tabBarIcon: ({ color }) => <Ionicons name="logo-apple" size={24} color={color} />
+          title: "Heroes",
+          tabBarIcon: ({ color }) => <Feather name="search" size={24} color={color} />
         }}
       />
+
     </Tabs>
+
   )
-}
+}   
